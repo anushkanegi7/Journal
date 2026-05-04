@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Scroll Animation</title>
+  <link rel="stylesheet" href="cabout.css" />
+</head>
+<body>
+<header class="top-banner">
+    <img src="images/all.png" alt="" class="head">
+</header>
+
+<section class="about-collage">
+
+  <!-- CENTER IMAGE -->
+  <div class="center">
+    <img src="images/a1.png" class="main active">
+    <img src="images/a2.png" class="main">
+    <img src="images/a3.png" class="main">
+  </div>
+
+  <!-- SIDE IMAGES -->
+  <img src="side1.jpg" class="floating img1">
+  <img src="side2.jpg" class="floating img2">
+  <img src="side3.jpg" class="floating img3">
+  <img src="side4.jpg" class="floating img4">
+  <img src="side1.jpg" class="floating img1">
+  <img src="side2.jpg" class="floating img2">
+  <img src="side3.jpg" class="floating img3">
+  <img src="side4.jpg" class="floating img4">
+  
+
+
+</section>
+
+   
+<script>
+const images = document.querySelectorAll(".main");
+let i = 0;
+
+setInterval(() => {
+  images[i].classList.remove("active");
+
+  i = (i + 1) % images.length;
+
+  images[i].classList.add("active");
+}, 1000);
+</script>
+</body>
+</html>
